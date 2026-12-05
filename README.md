@@ -143,3 +143,7 @@ With the Intelligent Crop Recommendation Portal, you can easily determine the op
 Enjoy farming smarter! 🌱✨
 
 * * *
+
+---
+
+Built by [Sandesh Gadal](https://www.sandeshgadal.com.np), backend and IoT developer in Chitwan, Nepal.
